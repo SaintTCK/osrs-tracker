@@ -1,5 +1,6 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-01T08:06:53.198212+00:00
+Checked at: 2026-12-02T06:18:35.249707+00:00
 
 Changes detected:
-- abyssal_sire: +5 KC (73 → 78)
+- abyssal_sire: +138 KC (78 → 216)
+- hespori: +1 KC (81 → 82)
