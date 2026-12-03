@@ -1,6 +1,6 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-02T06:18:35.249707+00:00
+Checked at: 2026-12-03T08:27:35.132226+00:00
 
 Changes detected:
-- abyssal_sire: +138 KC (78 → 216)
-- hespori: +1 KC (81 → 82)
+- overall: level 2275 → 2276
+- construction: level 88 → 89
