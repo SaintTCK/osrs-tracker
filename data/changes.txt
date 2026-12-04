@@ -1,7 +1,5 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-04T06:54:31.160365+00:00
+Checked at: 2026-12-04T15:30:52.305844+00:00
 
 Changes detected:
-- overall: level 2276 → 2277
-- farming: level 96 → 97
-- hespori: +1 KC (82 → 83)
+- chambers_of_xeric_challenge_mode: +2 KC (19 → 21)
