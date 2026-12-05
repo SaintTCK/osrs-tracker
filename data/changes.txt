@@ -1,7 +1,4 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-04T22:53:17.140531+00:00
+Checked at: 2026-12-05T03:58:17.732778+00:00
 
-Changes detected:
-- overall: level 2277 → 2278
-- construction: level 89 → 90
-- hespori: +1 KC (83 → 84)
+No meaningful changes detected.
