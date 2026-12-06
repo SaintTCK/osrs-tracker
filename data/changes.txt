@@ -1,7 +1,7 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-06T11:09:15.334350+00:00
+Checked at: 2026-12-06T19:39:43.802241+00:00
 
 Changes detected:
-- overall: level 2278 → 2280
-- herblore: level 86 → 87
-- construction: level 90 → 91
+- overall: level 2280 → 2281
+- runecrafting: level 87 → 88
+- hespori: +1 KC (84 → 85)
