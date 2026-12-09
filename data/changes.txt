@@ -1,4 +1,6 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-09T07:19:56.075435+00:00
+Checked at: 2026-12-09T22:55:25.589772+00:00
 
-No meaningful changes detected.
+Changes detected:
+- chambers_of_xeric: +2 KC (52 → 54)
+- general_graardor: +9 KC (86 → 95)
