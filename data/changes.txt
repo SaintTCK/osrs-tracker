@@ -1,6 +1,6 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-09T22:55:25.589772+00:00
+Checked at: 2026-12-10T10:57:52.300799+00:00
 
 Changes detected:
-- chambers_of_xeric: +2 KC (52 → 54)
-- general_graardor: +9 KC (86 → 95)
+- chambers_of_xeric_challenge_mode: +1 KC (27 → 28)
+- hespori: +1 KC (86 → 87)
