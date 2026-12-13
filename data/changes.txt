@@ -1,6 +1,9 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-13T03:31:51.389095+00:00
+Checked at: 2026-12-13T18:38:52.318583+00:00
 
 Changes detected:
-- chambers_of_xeric_challenge_mode: +2 KC (30 → 32)
-- hespori: +1 KC (87 → 88)
+- chambers_of_xeric_challenge_mode: +2 KC (32 → 34)
+- chaos_elemental: +2 KC (0 → 2)
+- chaos_fanatic: +1 KC (0 → 1)
+- crazy_archaeologist: +1 KC (19 → 20)
+- scorpia: +1 KC (0 → 1)
