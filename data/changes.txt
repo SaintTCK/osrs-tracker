@@ -1,9 +1,8 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-13T18:38:52.318583+00:00
+Checked at: 2026-12-14T08:22:52.054605+00:00
 
 Changes detected:
-- chambers_of_xeric_challenge_mode: +2 KC (32 → 34)
-- chaos_elemental: +2 KC (0 → 2)
-- chaos_fanatic: +1 KC (0 → 1)
-- crazy_archaeologist: +1 KC (19 → 20)
-- scorpia: +1 KC (0 → 1)
+- overall: level 2285 → 2286
+- herblore: level 87 → 88
+- giant_mole: +2 KC (1 → 3)
+- hespori: +1 KC (88 → 89)
