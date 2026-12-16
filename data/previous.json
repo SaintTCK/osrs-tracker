@@ -9,23 +9,23 @@
       "score": 0
     },
     "clue_scrolls_all": {
-      "rank": 176646,
+      "rank": 176667,
       "score": 83
     },
     "clue_scrolls_beginner": {
-      "rank": 106802,
+      "rank": 106814,
       "score": 22
     },
     "clue_scrolls_easy": {
-      "rank": 179553,
+      "rank": 179568,
       "score": 13
     },
     "clue_scrolls_elite": {
-      "rank": 159619,
+      "rank": 159632,
       "score": 1
     },
     "clue_scrolls_hard": {
-      "rank": 149119,
+      "rank": 149138,
       "score": 31
     },
     "clue_scrolls_master": {
@@ -33,7 +33,7 @@
       "score": 0
     },
     "clue_scrolls_medium": {
-      "rank": 183723,
+      "rank": 183750,
       "score": 16
     },
     "collections_logged": {
@@ -41,11 +41,11 @@
       "score": 461
     },
     "colosseum_glory": {
-      "rank": 56404,
+      "rank": 56424,
       "score": 591
     },
     "guardians_of_the_rift": {
-      "rank": 48578,
+      "rank": 48601,
       "score": 265
     },
     "last_man_standing": {
@@ -64,7 +64,7 @@
   "bosses": {
     "abyssal_sire": {
       "kills": 216,
-      "rank": 53695
+      "rank": 53714
     },
     "alchemical_hydra": {
       "kills": 0,
@@ -72,7 +72,7 @@
     },
     "amoxliatl": {
       "kills": 103,
-      "rank": 17077
+      "rank": 17083
     },
     "araxxor": {
       "kills": 0,
@@ -84,11 +84,11 @@
     },
     "barrows_chests": {
       "kills": 65,
-      "rank": 192239
+      "rank": 192271
     },
     "brutus": {
       "kills": 906,
-      "rank": 10759
+      "rank": 10763
     },
     "bryophyta": {
       "kills": 0,
@@ -108,11 +108,11 @@
     },
     "chambers_of_xeric": {
       "kills": 54,
-      "rank": 48083
+      "rank": 48094
     },
     "chambers_of_xeric_challenge_mode": {
       "kills": 34,
-      "rank": 16885
+      "rank": 16892
     },
     "chaos_elemental": {
       "kills": 2,
@@ -132,19 +132,19 @@
     },
     "crazy_archaeologist": {
       "kills": 20,
-      "rank": 145720
+      "rank": 145754
     },
     "dagannoth_prime": {
       "kills": 155,
-      "rank": 41798
+      "rank": 41806
     },
     "dagannoth_rex": {
       "kills": 305,
-      "rank": 42542
+      "rank": 42551
     },
     "dagannoth_supreme": {
       "kills": 242,
-      "rank": 25285
+      "rank": 25289
     },
     "deranged_archaeologist": {
       "kills": 0,
@@ -152,23 +152,23 @@
     },
     "doom_of_mokhaiotl": {
       "kills": 60,
-      "rank": 17458
+      "rank": 17471
     },
     "duke_sucellus": {
       "kills": 434,
-      "rank": 18230
+      "rank": 18233
     },
     "general_graardor": {
       "kills": 95,
-      "rank": 58429
+      "rank": 58443
     },
     "giant_mole": {
       "kills": 151,
-      "rank": 35282
+      "rank": 35290
     },
     "grotesque_guardians": {
       "kills": 111,
-      "rank": 30564
+      "rank": 30576
     },
     "hespori": {
       "kills": 90,
@@ -176,15 +176,15 @@
     },
     "kalphite_queen": {
       "kills": 18,
-      "rank": 60545
+      "rank": 60555
     },
     "king_black_dragon": {
       "kills": 74,
-      "rank": 35973
+      "rank": 35978
     },
     "kraken": {
       "kills": 349,
-      "rank": 86228
+      "rank": 86236
     },
     "kreearra": {
       "kills": 0,
@@ -192,19 +192,19 @@
     },
     "kril_tsutsaroth": {
       "kills": 8,
-      "rank": 77963
+      "rank": 77973
     },
     "lunar_chests": {
       "kills": 374,
-      "rank": 17275
+      "rank": 17283
     },
     "mad_angel": {
       "kills": 33,
-      "rank": 33974
+      "rank": 34016
     },
     "maggot_king": {
       "kills": 245,
-      "rank": 11623
+      "rank": 11631
     },
     "mimic": {
       "kills": 0,
@@ -240,15 +240,15 @@
     },
     "scurrius": {
       "kills": 22,
-      "rank": 76330
+      "rank": 76345
     },
     "shellbane_gryphon": {
       "kills": 256,
-      "rank": 15040
+      "rank": 15045
     },
     "skotizo": {
       "kills": 11,
-      "rank": 96499
+      "rank": 96509
     },
     "sol_heredit": {
       "kills": 0,
@@ -260,11 +260,11 @@
     },
     "tempoross": {
       "kills": 352,
-      "rank": 19686
+      "rank": 19690
     },
     "the_corrupted_gauntlet": {
       "kills": 386,
-      "rank": 46766
+      "rank": 46775
     },
     "the_fractured_archive": {
       "kills": 0,
@@ -272,23 +272,23 @@
     },
     "the_gauntlet": {
       "kills": 36,
-      "rank": 29855
+      "rank": 29856
     },
     "the_hueycoatl": {
       "kills": 370,
-      "rank": 6101
+      "rank": 6105
     },
     "the_leviathan": {
       "kills": 5,
-      "rank": 27310
+      "rank": 27320
     },
     "the_royal_titans": {
       "kills": 383,
-      "rank": 26120
+      "rank": 26134
     },
     "the_whisperer": {
       "kills": 9,
-      "rank": 22092
+      "rank": 22105
     },
     "theatre_of_blood": {
       "kills": 0,
@@ -304,11 +304,11 @@
     },
     "tombs_of_amascut": {
       "kills": 25,
-      "rank": 48035
+      "rank": 48047
     },
     "tombs_of_amascut_expert": {
       "kills": 36,
-      "rank": 37508
+      "rank": 37519
     },
     "tzkal_zuk": {
       "kills": 0,
@@ -316,11 +316,11 @@
     },
     "tztok_jad": {
       "kills": 5,
-      "rank": 43677
+      "rank": 43681
     },
     "vardorvis": {
       "kills": 57,
-      "rank": 33759
+      "rank": 33773
     },
     "venenatis": {
       "kills": 0,
@@ -332,23 +332,23 @@
     },
     "vorkath": {
       "kills": 24,
-      "rank": 95115
+      "rank": 95124
     },
     "wintertodt": {
       "kills": 539,
-      "rank": 120074
+      "rank": 120094
     },
     "yama": {
       "kills": 341,
-      "rank": 21543
+      "rank": 21555
     },
     "zalcano": {
       "kills": 280,
-      "rank": 14275
+      "rank": 14286
     },
     "zulrah": {
       "kills": 1507,
-      "rank": 17583
+      "rank": 17586
     }
   },
   "displayName": "sainttck",
@@ -356,117 +356,117 @@
     "agility": {
       "experience": 4388934,
       "level": 88,
-      "rank": 60519
+      "rank": 60539
     },
     "attack": {
       "experience": 14021103,
       "level": 99,
-      "rank": 51058
+      "rank": 51065
     },
     "construction": {
       "experience": 6943925,
       "level": 92,
-      "rank": 37680
+      "rank": 37696
     },
     "cooking": {
       "experience": 14112596,
       "level": 99,
-      "rank": 31918
+      "rank": 31921
     },
     "crafting": {
       "experience": 8804877,
       "level": 95,
-      "rank": 55214
+      "rank": 55223
     },
     "defence": {
       "experience": 13646912,
       "level": 99,
-      "rank": 49257
+      "rank": 49260
     },
     "farming": {
-      "experience": 11659638,
+      "experience": 11697410,
       "level": 97,
-      "rank": 77877
+      "rank": 77808
     },
     "firemaking": {
       "experience": 13470300,
       "level": 99,
-      "rank": 49045
+      "rank": 49067
     },
     "fishing": {
       "experience": 13035848,
       "level": 99,
-      "rank": 36937
+      "rank": 36945
     },
     "fletching": {
       "experience": 13078009,
       "level": 99,
-      "rank": 27987
+      "rank": 27994
     },
     "herblore": {
-      "experience": 4914103,
+      "experience": 4914807,
       "level": 89,
-      "rank": 81518
+      "rank": 81530
     },
     "hitpoints": {
       "experience": 34503973,
       "level": 99,
-      "rank": 42021
+      "rank": 42041
     },
     "hunter": {
       "experience": 4846472,
       "level": 89,
-      "rank": 73901
+      "rank": 73918
     },
     "magic": {
-      "experience": 14260641,
+      "experience": 14260795,
       "level": 99,
-      "rank": 68888
+      "rank": 68904
     },
     "mining": {
       "experience": 13401699,
       "level": 99,
-      "rank": 30255
+      "rank": 30264
     },
     "overall": {
-      "experience": 307598743,
+      "experience": 307637373,
       "level": 2287,
-      "rank": 28922
+      "rank": 28930
     },
     "prayer": {
       "experience": 4411732,
       "level": 88,
-      "rank": 52206
+      "rank": 52221
     },
     "ranged": {
       "experience": 34220958,
       "level": 99,
-      "rank": 39072
+      "rank": 39083
     },
     "runecrafting": {
       "experience": 4570160,
       "level": 88,
-      "rank": 50699
+      "rank": 50717
     },
     "sailing": {
       "experience": 13080857,
       "level": 99,
-      "rank": 16705
+      "rank": 16717
     },
     "slayer": {
       "experience": 4870986,
       "level": 89,
-      "rank": 116075
+      "rank": 116097
     },
     "smithing": {
       "experience": 3708732,
       "level": 86,
-      "rank": 76658
+      "rank": 76673
     },
     "strength": {
       "experience": 27528742,
       "level": 99,
-      "rank": 35421
+      "rank": 35436
     },
     "thieving": {
       "experience": 16886272,
@@ -476,10 +476,10 @@
     "woodcutting": {
       "experience": 13231274,
       "level": 99,
-      "rank": 36960
+      "rank": 36969
     }
   },
   "type": "ironman",
-  "updatedAt": "2026-12-16T01:43:51.408253+00:00",
+  "updatedAt": "2026-12-16T12:58:42.253180+00:00",
   "username": "sainttck"
 }
