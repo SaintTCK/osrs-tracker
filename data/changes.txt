@@ -1,6 +1,9 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-15T05:53:14.763998+00:00
+Checked at: 2026-12-16T01:43:51.408253+00:00
 
 Changes detected:
-- giant_mole: +27 KC (3 → 30)
-- kalphite_queen: +1 KC (0 → 1)
+- overall: level 2286 → 2287
+- herblore: level 88 → 89
+- giant_mole: +121 KC (30 → 151)
+- hespori: +1 KC (89 → 90)
+- kalphite_queen: +17 KC (1 → 18)
