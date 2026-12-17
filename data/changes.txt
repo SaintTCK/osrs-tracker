@@ -1,4 +1,7 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-16T21:31:12.952203+00:00
+Checked at: 2026-12-17T01:58:28.567122+00:00
 
-No meaningful changes detected.
+Changes detected:
+- overall: level 2287 → 2288
+- farming: level 97 → 98
+- hespori: +1 KC (90 → 91)
