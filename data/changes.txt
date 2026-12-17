@@ -1,4 +1,5 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-17T08:04:15.207673+00:00
+Checked at: 2026-12-17T15:29:19.096956+00:00
 
-No meaningful changes detected.
+Changes detected:
+- giant_mole: +2 KC (151 → 153)
