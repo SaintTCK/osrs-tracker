@@ -1,4 +1,7 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-17T20:08:31.717606+00:00
+Checked at: 2026-12-18T00:00:38.186222+00:00
 
-No meaningful changes detected.
+Changes detected:
+- overall: level 2288 → 2289
+- construction: level 92 → 93
+- giant_mole: +37 KC (153 → 190)
