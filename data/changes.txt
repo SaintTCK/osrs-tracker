@@ -1,4 +1,5 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-19T13:42:24.522723+00:00
+Checked at: 2026-12-19T17:58:08.484117+00:00
 
-No meaningful changes detected.
+Changes detected:
+- hespori: +1 KC (92 → 93)
