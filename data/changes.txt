@@ -1,4 +1,6 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-21T08:04:36.114329+00:00
+Checked at: 2026-12-21T18:22:51.025738+00:00
 
-No meaningful changes detected.
+Changes detected:
+- overall: level 2290 → 2291
+- herblore: level 90 → 91
