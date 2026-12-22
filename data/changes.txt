@@ -1,7 +1,4 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-22T01:05:31.612010+00:00
+Checked at: 2026-12-22T08:10:45.204649+00:00
 
-Changes detected:
-- chambers_of_xeric_challenge_mode: +3 KC (37 → 40)
-- giant_mole: +10 KC (190 → 200)
-- kalphite_queen: +14 KC (18 → 32)
+No meaningful changes detected.
