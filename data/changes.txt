@@ -1,4 +1,6 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-23T08:00:57.077158+00:00
+Checked at: 2026-12-23T16:06:13.441847+00:00
 
-No meaningful changes detected.
+Changes detected:
+- overall: level 2291 → 2292
+- farming: level 98 → 99
