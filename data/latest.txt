@@ -4,93 +4,93 @@ SaintTCK OSRS Tracker
 Username: sainttck
 Display Name: sainttck
 Account Type: ironman
-Updated At: 2026-12-24T16:55:03.384761+00:00
+Updated At: 2026-12-24T21:43:59.394126+00:00
 
 Skills
 ------
-agility: level 88, xp 4389127, rank 60840
-attack: level 99, xp 14090274, rank 50543
-construction: level 94, xp 8000309, rank 36509
-cooking: level 99, xp 14112856, rank 32080
-crafting: level 95, xp 8805752, rank 55442
-defence: level 99, xp 13718679, rank 48650
-farming: level 99, xp 13133197, rank 71680
-firemaking: level 99, xp 13471376, rank 49113
-fishing: level 99, xp 13035848, rank 37099
-fletching: level 99, xp 13091338, rank 27508
-herblore: level 91, xp 6103567, rank 64052
-hitpoints: level 99, xp 34724757, rank 41907
-hunter: level 89, xp 4846472, rank 74175
-magic: level 99, xp 14341409, rank 68659
-mining: level 99, xp 13401699, rank 30410
-overall: level 2293, xp 312380087, rank 28026
-prayer: level 88, xp 4422545, rank 52293
-ranged: level 99, xp 34522697, rank 38910
-runecrafting: level 88, xp 4570582, rank 50966
-sailing: level 99, xp 13080857, rank 17064
-slayer: level 89, xp 4971096, rank 115128
-smithing: level 86, xp 3708957, rank 76956
-strength: level 99, xp 27708071, rank 35378
-thieving: level 99, xp 16891301, rank 14260
-woodcutting: level 99, xp 13237321, rank 36945
+agility: level 88, xp 4389127, rank 60844
+attack: level 99, xp 14090274, rank 50551
+construction: level 94, xp 8348750, rank 36163
+cooking: level 99, xp 14112856, rank 32086
+crafting: level 95, xp 8805752, rank 55448
+defence: level 99, xp 13718679, rank 48656
+farming: level 99, xp 13176133, rank 70740
+firemaking: level 99, xp 13471376, rank 49115
+fishing: level 99, xp 13035848, rank 37109
+fletching: level 99, xp 13091338, rank 27509
+herblore: level 91, xp 6204587, rank 62848
+hitpoints: level 99, xp 34724757, rank 41908
+hunter: level 89, xp 4846472, rank 74187
+magic: level 99, xp 14349786, rank 68605
+mining: level 99, xp 13401699, rank 30415
+overall: level 2293, xp 312880861, rank 28034
+prayer: level 88, xp 4422545, rank 52301
+ranged: level 99, xp 34522697, rank 38920
+runecrafting: level 88, xp 4570582, rank 50974
+sailing: level 99, xp 13080857, rank 17078
+slayer: level 89, xp 4971096, rank 115145
+smithing: level 86, xp 3708957, rank 76968
+strength: level 99, xp 27708071, rank 35389
+thieving: level 99, xp 16891301, rank 14265
+woodcutting: level 99, xp 13237321, rank 36951
 
 Bosses
 ------
-abyssal_sire: 216 KC, rank 53985
-amoxliatl: 103 KC, rank 17205
-barrows_chests: 65 KC, rank 192806
-brutus: 906 KC, rank 10852
-chambers_of_xeric: 54 KC, rank 48230
-chambers_of_xeric_challenge_mode: 40 KC, rank 15922
+abyssal_sire: 216 KC, rank 53993
+amoxliatl: 103 KC, rank 17208
+barrows_chests: 65 KC, rank 192823
+brutus: 906 KC, rank 10856
+chambers_of_xeric: 54 KC, rank 48233
+chambers_of_xeric_challenge_mode: 40 KC, rank 15925
 chaos_elemental: 2 KC, rank -1
 chaos_fanatic: 1 KC, rank -1
-crazy_archaeologist: 20 KC, rank 146117
-dagannoth_prime: 155 KC, rank 41927
+crazy_archaeologist: 20 KC, rank 146136
+dagannoth_prime: 155 KC, rank 41930
 dagannoth_rex: 305 KC, rank 42691
-dagannoth_supreme: 242 KC, rank 25346
-doom_of_mokhaiotl: 60 KC, rank 17620
-duke_sucellus: 434 KC, rank 18374
-general_graardor: 95 KC, rank 58616
-giant_mole: 200 KC, rank 30671
-grotesque_guardians: 111 KC, rank 30802
-hespori: 95 KC, rank 43279
-kalphite_queen: 32 KC, rank 55682
-king_black_dragon: 74 KC, rank 36047
-kraken: 349 KC, rank 86422
-kril_tsutsaroth: 8 KC, rank 78197
-lunar_chests: 374 KC, rank 17426
-mad_angel: 33 KC, rank 34851
-maggot_king: 245 KC, rank 11800
+dagannoth_supreme: 242 KC, rank 25347
+doom_of_mokhaiotl: 60 KC, rank 17626
+duke_sucellus: 434 KC, rank 18382
+general_graardor: 95 KC, rank 58621
+giant_mole: 200 KC, rank 30672
+grotesque_guardians: 111 KC, rank 30812
+hespori: 95 KC, rank 43283
+kalphite_queen: 32 KC, rank 55686
+king_black_dragon: 74 KC, rank 36050
+kraken: 349 KC, rank 86428
+kril_tsutsaroth: 8 KC, rank 78201
+lunar_chests: 374 KC, rank 17430
+mad_angel: 33 KC, rank 34874
+maggot_king: 245 KC, rank 11805
 scorpia: 1 KC, rank -1
-scurrius: 22 KC, rank 76675
-shellbane_gryphon: 256 KC, rank 15160
-skotizo: 11 KC, rank 96759
-tempoross: 352 KC, rank 19717
-the_corrupted_gauntlet: 386 KC, rank 46956
-the_gauntlet: 36 KC, rank 29895
-the_hueycoatl: 370 KC, rank 6169
-the_leviathan: 5 KC, rank 27483
-the_royal_titans: 383 KC, rank 26350
-the_whisperer: 9 KC, rank 22270
-tombs_of_amascut: 25 KC, rank 48229
-tombs_of_amascut_expert: 36 KC, rank 37760
-tztok_jad: 5 KC, rank 43749
-vardorvis: 57 KC, rank 33951
-vorkath: 24 KC, rank 95472
-wintertodt: 539 KC, rank 120106
-yama: 341 KC, rank 21718
-zalcano: 280 KC, rank 14343
-zulrah: 1507 KC, rank 17630
+scurrius: 22 KC, rank 76683
+shellbane_gryphon: 256 KC, rank 15163
+skotizo: 11 KC, rank 96772
+tempoross: 352 KC, rank 19720
+the_corrupted_gauntlet: 386 KC, rank 46965
+the_gauntlet: 36 KC, rank 29897
+the_hueycoatl: 370 KC, rank 6172
+the_leviathan: 5 KC, rank 27490
+the_royal_titans: 383 KC, rank 26361
+the_whisperer: 9 KC, rank 22283
+tombs_of_amascut: 25 KC, rank 48236
+tombs_of_amascut_expert: 36 KC, rank 37765
+tztok_jad: 5 KC, rank 43752
+vardorvis: 57 KC, rank 33962
+vorkath: 24 KC, rank 95476
+wintertodt: 539 KC, rank 120110
+yama: 341 KC, rank 21723
+zalcano: 280 KC, rank 14344
+zulrah: 1507 KC, rank 17631
 
 Activities
 ----------
-clue_scrolls_all: 83, rank 177055
-clue_scrolls_beginner: 22, rank 107075
-clue_scrolls_easy: 13, rank 179894
-clue_scrolls_elite: 1, rank 159905
-clue_scrolls_hard: 31, rank 149430
-clue_scrolls_medium: 16, rank 184151
+clue_scrolls_all: 83, rank 177069
+clue_scrolls_beginner: 22, rank 107082
+clue_scrolls_easy: 13, rank 179903
+clue_scrolls_elite: 1, rank 159918
+clue_scrolls_hard: 31, rank 149435
+clue_scrolls_medium: 16, rank 184171
 collections_logged: 461, rank -1
-colosseum_glory: 591, rank 56762
-guardians_of_the_rift: 265, rank 48806
+colosseum_glory: 591, rank 56772
+guardians_of_the_rift: 265, rank 48814
 pvp_arena: 2500, rank -1
