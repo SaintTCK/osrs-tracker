@@ -1,6 +1,5 @@
 SaintTCK OSRS tracker update
-Checked at: 2026-12-29T19:22:53.909075+00:00
+Checked at: 2026-12-30T01:00:05.399654+00:00
 
 Changes detected:
-- overall: level 2295 → 2296
-- construction: level 95 → 96
+- chambers_of_xeric_challenge_mode: +2 KC (50 → 52)
